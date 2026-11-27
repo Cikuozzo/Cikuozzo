@@ -1,0 +1,15 @@
+# Settings: https://github.com/pedrocatalao/github-cool-readme#settings
+user: Cikuozzo
+show: [summary, languages, contributions, weekly, streaks, about, repos, downloads]
+count:
+  private: false
+  orgs: true
+look:
+  style: classic
+  color: github
+  background: none
+cards:
+  about:
+    headline: null        # shown large, e.g. "Hi, I'm *Cikuozzo*"; *words* in the accent colour
+    lines: []             # a line each, e.g. ["I build developer tools."]
+    facts: {}             # label: text, e.g. { Focus: Rust, Based in: Lisbon }
